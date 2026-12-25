@@ -17,8 +17,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/long-cang/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/great-vibes/index.css" />
   </noscript>
-  <script type="module" crossorigin src="./assets/index-BwT7zPuW.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DVGsu-ju.css">
+  <script type="module" crossorigin src="./assets/index-DdJfi_Sl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CDH8tmrL.css">
 </head>
 <body class="intro-pending">
   <canvas id="scene" aria-label="3D 星河粒子生日蛋糕交互画布" tabindex="0"></canvas>
@@ -67,6 +67,7 @@
       <span id="photo-badge" class="photo-badge hidden">0</span>
     </button>
     <button id="btn-blessing" class="tool-btn" title="编辑开场结束后的祝福文字" aria-label="编辑祝福文字">祝福</button>
+    <button id="btn-letter" class="tool-btn" type="button" title="写一封信" aria-label="写一封信">写信</button>
     <a id="make-own-tree" class="tool-btn hidden">制作我的生日蛋糕</a>
 
     <button id="btn-reset" class="tool-btn" title="重置视角 (R)" aria-label="重置相机视角">重置</button>
@@ -228,6 +229,44 @@
         <button id="btn-blessing-reset" class="tool-btn">恢复默认</button>
         <button id="btn-blessing-cancel" class="tool-btn">取消</button>
       </div>
+    </div>
+  </div>
+
+  <button id="letter-entry" class="letter-entry hidden" type="button" aria-label="拆开信件">💌 拆开信</button>
+
+  <div id="letter-modal" class="photo-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letter-modal-title">
+    <div class="photo-modal-card">
+      <div class="photo-modal-header">
+        <strong id="letter-modal-title">写一封信</strong>
+        <button id="btn-letter-close" class="cam-close" aria-label="关闭写信">×</button>
+      </div>
+      <label class="blessing-field">
+        <span>称呼</span>
+        <input id="input-letter-to" class="blessing-input" type="text" maxlength="40" placeholder="例如：亲爱的你" />
+      </label>
+      <label class="blessing-field">
+        <span>信件正文（每行一段，最多 2000 字）</span>
+        <textarea id="input-letter-body" class="blessing-textarea" rows="10" maxlength="2000" placeholder="写下想对 TA 说的话…"></textarea>
+      </label>
+      <label class="blessing-field">
+        <span>落款</span>
+        <input id="input-letter-sender" class="blessing-input" type="text" maxlength="16" placeholder="例如：爱你的我" />
+      </label>
+      <div class="photo-modal-actions">
+        <button id="btn-letter-save" class="tool-btn active" type="button">保存信件</button>
+        <button id="btn-letter-reset" class="tool-btn" type="button">清空信件</button>
+        <button id="btn-letter-cancel" class="tool-btn" type="button">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="letter-read-modal" class="letter-read-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letter-read-to">
+    <div class="letter-paper">
+      <button id="btn-letter-read-close" class="letter-read-close" type="button" aria-label="收起信件">×</button>
+      <div id="letter-read-to" class="letter-read-to"></div>
+      <div id="letter-read-body" class="letter-read-body"></div>
+      <div id="letter-read-sender" class="letter-read-sender"></div>
+      <div class="letter-read-seal" aria-hidden="true">生日<br>快乐</div>
     </div>
   </div>
 
