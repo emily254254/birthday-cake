@@ -17,8 +17,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/long-cang/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/great-vibes/index.css" />
   </noscript>
-  <script type="module" crossorigin src="./assets/index-Dt63bPSJ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C5Oz2EkN.css">
+  <script type="module" crossorigin src="./assets/index-BwT7zPuW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DVGsu-ju.css">
 </head>
 <body class="intro-pending">
   <canvas id="scene" aria-label="3D 星河粒子生日蛋糕交互画布" tabindex="0"></canvas>
@@ -29,6 +29,7 @@
     title="点击编辑祝福语（Enter 确认）"
     aria-label="生日祝福语，点击可修改"
   >Happy Birthday</h1>
+  <div id="greeting-sub" class="greeting-sub hidden" aria-live="polite"></div>
 
   <div class="toolbar" role="toolbar" aria-label="生日蛋糕控制栏">
     <button id="btn-rotate" class="tool-btn icon-btn" title="暂停/继续旋转 (Space)" aria-label="暂停自动旋转">❚❚</button>
@@ -38,6 +39,7 @@
     </button>
     <button id="btn-blow" class="tool-btn cake-btn" type="button" title="吹灭生日蜡烛 (B)" aria-label="吹灭生日蜡烛">吹蜡烛</button>
     <button id="btn-cut" class="tool-btn cake-btn is-locked" type="button" title="先吹灭蜡烛再切蛋糕 (C)" aria-label="切蛋糕" aria-disabled="true">切蛋糕</button>
+    <button id="btn-restore-cake" class="tool-btn cake-btn hidden" type="button" title="把已切出的蛋糕块复原回整块蛋糕 (U)" aria-label="复原蛋糕" aria-disabled="false">复原蛋糕</button>
     <button id="btn-relight" class="tool-btn cake-btn hidden" type="button" title="重新点亮蜡烛 (L)" aria-label="重新点亮蜡烛">重新点蜡烛</button>
     <button id="btn-photo-fireworks" class="tool-btn" type="button" aria-pressed="false">烟花秀</button>
 
@@ -229,7 +231,7 @@
     </div>
   </div>
 
-  <div id="hint" class="hint">拖拽旋转 · 滚轮缩放 · 点击撒星光/照片 · B 吹蜡烛 · C 切蛋糕 · X 星愿星海</div>
+  <div id="hint" class="hint">拖拽旋转 · 滚轮缩放 · 点击撒星光/照片 · 连点蛋糕5次放烟花 · B 吹蜡烛 · C 切蛋糕 · U 复原</div>
   <div class="brand-mark" aria-hidden="true">✧ Galaxy Birthday Cake ✧</div>
 
   <div id="birthday-wishes" class="birthday-wishes" aria-hidden="true"></div>
