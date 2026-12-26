@@ -17,8 +17,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/long-cang/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/great-vibes/index.css" />
   </noscript>
-  <script type="module" crossorigin src="./assets/index-BgpbbxfF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DdiAb7mg.css">
+  <script type="module" crossorigin src="./assets/index-L3WaxGxj.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CxDLZwH7.css">
 </head>
 <body class="intro-pending">
   <canvas id="scene" aria-label="3D 星河粒子生日蛋糕交互画布" tabindex="0"></canvas>
@@ -42,6 +42,7 @@
     <button id="btn-restore-cake" class="tool-btn cake-btn hidden" type="button" title="把已切出的蛋糕块复原回整块蛋糕 (U)" aria-label="复原蛋糕" aria-disabled="false">复原蛋糕</button>
     <button id="btn-relight" class="tool-btn cake-btn hidden" type="button" title="重新点亮蜡烛 (L)" aria-label="重新点亮蜡烛">重新点蜡烛</button>
     <button id="btn-photo-fireworks" class="tool-btn" type="button" aria-pressed="false">烟花秀</button>
+    <button id="btn-letter" class="tool-btn" type="button" title="查看信件 / 写一封信" aria-label="查看信件或写一封信">信件</button>
 
     <div class="divider" aria-hidden="true"></div>
 
@@ -67,7 +68,6 @@
       <span id="photo-badge" class="photo-badge hidden">0</span>
     </button>
     <button id="btn-blessing" class="tool-btn" title="编辑开场结束后的祝福文字" aria-label="编辑祝福文字">祝福</button>
-    <button id="btn-letter" class="tool-btn" type="button" title="写一封信" aria-label="写一封信">写信</button>
     <a id="make-own-tree" class="tool-btn hidden">制作我的生日蛋糕</a>
 
     <button id="btn-reset" class="tool-btn" title="重置视角 (R)" aria-label="重置相机视角">重置</button>
@@ -232,7 +232,7 @@
     </div>
   </div>
 
-  <button id="letter-entry" class="letter-entry hidden" type="button" aria-label="拆开信件">💌 拆开信</button>
+  <button id="letter-entry" class="letter-entry hidden" type="button" aria-label="拆开信件">💌</button>
 
   <div id="letter-modal" class="photo-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letter-modal-title">
     <div class="photo-modal-card">
@@ -263,6 +263,7 @@
   <div id="letter-read-modal" class="letter-read-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letter-read-to">
     <div class="letter-paper">
       <button id="btn-letter-read-close" class="letter-read-close" type="button" aria-label="收起信件">×</button>
+      <button id="btn-letter-edit" class="letter-edit-btn hidden" type="button">编辑信件</button>
       <div id="letter-read-to" class="letter-read-to"></div>
       <div id="letter-read-body" class="letter-read-body"></div>
       <div id="letter-read-sender" class="letter-read-sender"></div>
